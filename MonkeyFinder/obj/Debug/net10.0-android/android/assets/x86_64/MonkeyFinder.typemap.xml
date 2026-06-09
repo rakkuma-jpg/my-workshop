@@ -1,0 +1,10 @@
+<api type="debug" assembly-name="MonkeyFinder" mvid="dd7f0e647a914fca9ecffc646d40baf1">
+  <java-to-managed>
+    <entry java-name="crc64c2e3c35ecaf1aecc/MainActivity" managed-name="MonkeyFinder.MainActivity, MonkeyFinder" managed-type-token-id="33554441" />
+    <entry java-name="crc64c2e3c35ecaf1aecc/MainApplication" managed-name="MonkeyFinder.MainApplication, MonkeyFinder" managed-type-token-id="33554442" />
+  </java-to-managed>
+  <managed-to-java>
+    <entry java-name="crc64c2e3c35ecaf1aecc/MainActivity" managed-name="MonkeyFinder.MainActivity, MonkeyFinder" managed-type-token-id="33554441" />
+    <entry java-name="crc64c2e3c35ecaf1aecc/MainApplication" managed-name="MonkeyFinder.MainApplication, MonkeyFinder" managed-type-token-id="33554442" />
+  </managed-to-java>
+</api>

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MonkeyFinder.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
