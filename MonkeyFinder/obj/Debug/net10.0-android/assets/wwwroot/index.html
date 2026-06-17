@@ -15,13 +15,44 @@
 
     <div class="status-bar-safe-area"></div>
 
-    <div id="app">Loading...</div>
+    <div id="app">
+        <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; height:100vh; gap:1rem;">
+            <svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                <style type="text/css">
+                    .ring {
+                        transform-origin: 16px 16px;
+                        animation: spin 1.5s linear infinite;
+                    }
+
+                    @keyframes spin {
+                        from {
+                            transform: rotate(0deg);
+                        }
+
+                        to {
+                            transform: rotate(360deg);
+                        }
+                    }
+                </style>
+                <circle class="ring" cx="16" cy="16" r="12"
+                        fill="none"
+                        stroke="#0078d4"
+                        stroke-width="3"
+                        stroke-dasharray="40 20"
+                        stroke-linecap="round" />
+            </svg>
+            <p style="font-family: 'Segoe UI', sans-serif; color: #605e5c; font-size: 14px;">Loading...</p>
+        </div>
+    </div>
 
     <div id="blazor-error-ui" data-nosnippet>
         An unhandled error has occurred.
         <a href="." class="reload">Reload</a>
         <span class="dismiss">🗙</span>
     </div>
+
+    <!-- paste this code from documentation becausd this projet uses index.html rather than a app.razor or main.razor -->
+    <script src="_content/Microsoft.FluentUI.AspNetCore.Components/Microsoft.FluentUI.AspNetCore.Components.lib.module.js" type="module" async></script>
 
     <script src="_framework/blazor.webview.js" autostart="false"></script>
 </body>

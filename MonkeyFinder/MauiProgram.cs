@@ -1,4 +1,5 @@
 ﻿using Microsoft.Extensions.Logging;
+using Microsoft.FluentUI.AspNetCore.Components;
 
 namespace MonkeyFinder
 {
@@ -15,6 +16,8 @@ namespace MonkeyFinder
                 });
 
             builder.Services.AddMauiBlazorWebView();
+            builder.Services.AddFluentUIComponents();
+
             builder.Services.AddSingleton<MonkeyService>();
 
 #if DEBUG

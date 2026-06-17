@@ -1,4 +1,4 @@
-<api type="debug" assembly-name="MonkeyFinder" mvid="dd7f0e647a914fca9ecffc646d40baf1">
+<api type="debug" assembly-name="MonkeyFinder" mvid="99c93db841394273bb9e4a8c8d96d933">
   <java-to-managed>
     <entry java-name="crc64c2e3c35ecaf1aecc/MainActivity" managed-name="MonkeyFinder.MainActivity, MonkeyFinder" managed-type-token-id="33554441" />
     <entry java-name="crc64c2e3c35ecaf1aecc/MainApplication" managed-name="MonkeyFinder.MainApplication, MonkeyFinder" managed-type-token-id="33554442" />

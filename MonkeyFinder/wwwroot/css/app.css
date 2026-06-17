@@ -101,8 +101,8 @@ textarea {
 
 .card-list {
     list-style: none;
-    padding: 0;
-    margin: 5px;
+    padding: 0px;
+    margin: 0px;
     max-width: 800px;
     width: 100%;
 }
@@ -185,7 +185,7 @@ textarea {
 
 .detailscard-header {
     background-color: #fff;
-    padding: "0 0 25px 0";
+    padding: 0 0 25px 0;
     /* Top = Right = Bottom = Left = 25px */
     position: relative;
 }
